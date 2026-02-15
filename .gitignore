@@ -1,2 +1,25 @@
+# Dependencies
 node_modules/
+
+# Build output
+dist/
+
+# Test artifacts
 test/sample.txt.new
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
